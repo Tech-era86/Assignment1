@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style1.css">
     <title>My_Protfolio</title>
 </head>
 
@@ -11,132 +13,152 @@
         <h1>Suchita Sapkota</h1>
         <p> Computer Engineering Student</p>
         <nav>
-        <a href="#about">About |</a>
-        <a href="#education">Education |</a>
-        <a href="#interest">Interest |</a>
-        <a href="#contacts">Contact</a>
+            <a href="#about">About |</a>
+            <a href="#education">Education |</a>
+            <a href="#interest">Interest |</a>
+            <a href="#contacts">Contact</a>
         </nav>
     </header>
-    
-<main>
-  <section id="about"><h2> About me</h2>
-        <img src="photo/suchita.jpg" alt="profile picture" width="150" height="'150">
-        <p> A third year undergraduate student of Computer Engineering who loves to explore new technologies and develop innovative solutions.I am enthusiastic about learning and applying new skills in real-world scenarios. </p>
-       <p> Visit 
-        <a href="https://developer.mozilla.org/"  target="_blank" rel="noopener">
-        MND WEB DOCS</a>
-         , the best place to learn html.
-        </p>
-   </section>
-        <br>
 
+    <main>
 
-        <section id="education"><h2>Education</h2>
-      
-        <table border="1">
-            <thead>
-        <tr>
-            <th>Level</th>
-            <th>Institution</th>
-            <th>Year</th>
-        </tr>
-        </thead>
-        <tbody>
-        <tr>
-            <td>Bachelor (running)</td>
-            <td>ACEM</td>
-            <td>2024-present</td>
-        </tr>
-        <tr>
-            <td>+2 science</td>
-            <td>Kathmandu Model College</td>
-            <td>2020-2022</td>
-        </tr>
-        <tr>
-            <td>SEE</td>
-            <td>Tulsi Boarding School</td>
-            <td>2019</td>
-        </tr>
-        </tbody>
-        </table>
-</section>
-
-
-        <section id="interest"><h2>Interest and goals</h2>
-        <h3>My hobbies</h3>
-        <ul>
-        <li>listening music and playing guitar</li>
-        <li>painting and drawing</li>
-        <li>travelling,enyoing nature</li>
-        <li>watching movies</li>
-        </ul>
-        <h3 >My goals this semester</h3>
-        <ol>
-        <li> to develop a good project</li>
-        <li> to learn more about web development,python,AI/machine learning</li>
-        <li> to improve my communication skills</li>
-        </ol>
+        <section id="about">
+            <h2> About me</h2>
+            <div class="about-container">
+                <img src="images.jpeg" alt="profile picture" width="150" height="150">
+                <div>
+                    <p> A third year undergraduate student of Computer Engineering who loves to explore new technologies
+                        and
+                        develop innovative solutions.I am enthusiastic about learning and applying new skills in
+                        real-world
+                        scenarios. </p>
+                    <p> Visit <a href="https://developer.mozilla.org/" target="_blank" rel="noopener">
+                            MDN WEB DOCS</a> , the best place to learn html.
+                    </p>
+                </div>
+            </div>
         </section>
 
-<section id="contacts"><h2>Contacts</h2>
 
-<form action="#" method="post">
-<p>
-<label for ="name">Name</label>
-<input type ="text" id ="name" name="name" required>
-</p>
+        <section id="education" class="card">
+            <h2>Education</h2>
 
-<label for ="email">Email</label>
-<input type ="email" id ="email" name="email" required><br></br>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bachelor (running)</td>
+                        <td>ACEM</td>
+                        <td>2024-present</td>
+                    </tr>
+                    <tr>
+                        <td>+2 science</td>
+                        <td>Kathmandu Model College</td>
+                        <td>2020-2022</td>
+                    </tr>
+                    <tr>
+                        <td>SEE</td>
+                        <td>Tulsi Boarding School</td>
+                        <td>2019</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
 
-<label for ="phone">Phone(10 digits)</label>
-<input type ="tel" id ="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required><br></br>
 
-<fieldset>
-    <legend>Gender</legend>
-<input type ="radio" id ="male" name="gender"value="male">
-<label for ="male">Male</label>
+        <section id="interest" class="card">
+            <h2>Interest and goals</h2>
 
-<input type ="radio" id ="female" name="gender"value="female">
-<label for ="female">Female</label>
+            <div class="flex-container">
 
-<input type ="radio" id ="other" name="gender" value="other">
-<label for ="other">Other</label><br>
-</fieldset>
-<p>
-<label for ="program">Program</label>
-<select id="program" name="program" required>
-   <option value="">--Select--</option>
-   <option value="BCT">BCT</option>
-   <option value="BCE">BCE</option>
-   <option value="BEI">BEI</option>
-</select>
-</p>
+                <div class="list-box">
+                    <h3>My hobbies</h3>
+                    <ul>
+                        <li>listening music and playing guitar</li>
+                        <li>painting and drawing</li>
+                        <li>travelling,enyoing nature</li>
+                        <li>watching movies</li>
+                    </ul>
+                </div>
 
-<fieldset>
-    <legend>Interests</legend>
-    <input type ="checkbox" id ="web" name="interest" value="web">
-    <label for ="web">Web Development</label>
+                <div class="list-box">
+                    <h3>My goals this semester</h3>
+                    <ol>
+                        <li> To develop a good project</li>
+                        <li> To learn more about web development,python,AI/machine learning</li>
+                        <li> To improve my communication skills</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
 
-    <input type ="checkbox" id ="ai" name="interest" value="ai">
-    <label for ="ai">AI/Machine learning</label>
+        <section id="contacts" class="card  ">
+            <h2>Contacts</h2>
 
-    <input type ="checkbox" id ="network" name="interest" value="network">
-    <label for ="network">Network and cybersecurity</label>
-</fieldset>
+            <form action="#" method="post">
+                <p>
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </p>
 
-<p>
-<label for ="message">Message:</label><br>
-<textarea id ="message" rows="4" cols="30" name="message"></textarea><br>
-</p>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required><br></br>
 
-<button type ="submit"> Send</button>
-</form>
-</section>
-</main>
+                <label for="phone">Phone(10 digits)</label>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required><br>
 
-<footer>
-    <p>&copy; 2026 Suchita_Sapkota | <a href="#top">Back to top</a></p>
-</footer>    
+                <fieldset>
+                    <legend>Gender</legend>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Other</label><br>
+                </fieldset>
+                <p>
+                    <label for="program">Program</label>
+                    <select id="program" name="program" required>
+                        <option value="">--Select--</option>
+                        <option value="BCT">BCT</option>
+                        <option value="BCE">BCE</option>
+                        <option value="BEI">BEI</option>
+                    </select>
+                </p>
+
+                <fieldset>
+                    <legend>Interests</legend>
+                    <input type="checkbox" id="web" name="interest" value="web">
+                    <label for="web">Web Development</label>
+
+                    <input type="checkbox" id="ai" name="interest" value="ai">
+                    <label for="ai">AI/Machine learning</label>
+
+                    <input type="checkbox" id="network" name="interest" value="network">
+                    <label for="network">Network and cybersecurity</label>
+                </fieldset>
+
+                <p>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" rows="4" cols="30" name="message"></textarea><br>
+                </p>
+
+                <button type="submit"> Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Suchita_Sapkota | <a href="#top">Back to top</a></p>
+    </footer>
 </body>
+
 </html>
